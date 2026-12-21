@@ -1,0 +1,5 @@
+Model,Time/frame (ms),Std (ms),FPS,Detections/frame,Params (M),"Memory (MB, fp32)",Weight file (MB),Mean confidence
+YOLOv3,2149.8,388.6,0.47,8.8,103.75,415.0,207.9,0.742
+SSD300,812.7,179.4,1.23,4.93,35.64,142.6,142.6,0.672
+RetinaNet,5628.3,973.8,0.18,10.07,34.01,136.1,136.6,0.698
+YOLOv8n,166.2,79.0,6.02,7.07,3.16,12.6,6.5,0.709

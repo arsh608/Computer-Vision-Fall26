@@ -1,0 +1,5 @@
+Model,small,medium,large
+RetinaNet,62,193,47
+SSD300,15,112,21
+YOLOv3,26,193,45
+YOLOv8n,18,159,35

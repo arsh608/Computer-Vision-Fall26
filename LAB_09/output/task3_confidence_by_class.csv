@@ -1,0 +1,5 @@
+Object,RetinaNet,SSD300,YOLOv3
+bed,0.45,,
+cake,0.43,,
+person,0.66,0.89,0.66
+pizza,0.42,,
